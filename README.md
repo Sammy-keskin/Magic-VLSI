@@ -51,7 +51,8 @@
     Bu işlemlerden sonra `.mag`, `.ext` ve `.spice` dosyalarınız doğrudan `/workspaces/Magic-VLSI` klasöründe oluşacaktır.
 
 16. Eğer daha sonra tekrar giriş yapmak isterseniz codespaceinizi açıp oradaki terminale:
-   ```vncserver :1 -geometry 1280x800 -depth 24
+   ```tcl
+   vncserver :1 -geometry 1280x800 -depth 24
    websockify -D --web=/usr/share/novnc/ 6080 localhost:5901
    DISPLAY=:1 startxfce4 &
    ```
